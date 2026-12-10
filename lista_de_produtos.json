@@ -1,0 +1,152 @@
+[
+  {
+    "id": 1,
+    "nome": "Lucidix 10 mg (30 comprimidos)",
+    "preco": 89.90,
+    "descricao": "Comprimido de liberação prolongada que aumenta a consciência durante o sono REM, facilitando o sonho lúcido."
+  },
+  {
+    "id": 2,
+    "nome": "Aerofleur Spray Sublingual (20 ml)",
+    "preco": 64.50,
+    "descricao": "Spray sublingual de ação rápida que favorece sonhos de voo e sensação de leveza."
+  },
+  {
+    "id": 3,
+    "nome": "Nostalgin Cápsulas (60 unidades)",
+    "preco": 112.00,
+    "descricao": "Cápsulas que ativam circuitos de memória afetiva, induzindo sonhos ambientados em cenários da infância."
+  },
+  {
+    "id": 4,
+    "nome": "Oceanil Gotas (30 ml)",
+    "preco": 58.90,
+    "descricao": "Gotas orais para sonhos aquáticos: mergulhos, cidades submersas e respiração debaixo d'água."
+  },
+  {
+    "id": 5,
+    "nome": "Vividor Gel (30 cápsulas gelatinosas)",
+    "preco": 97.00,
+    "descricao": "Cápsulas gelatinosas que intensificam cores, texturas e detalhes dos sonhos, sem alterar o tema."
+  },
+  {
+    "id": 6,
+    "nome": "Onirix Band Pro",
+    "preco": 1299.00,
+    "descricao": "Banda de cabeça com eletrodos que detecta o sono REM e emite pulsos de luz e som para disparar a lucidez."
+  },
+  {
+    "id": 7,
+    "nome": "SomnoLens Máscara Imersiva",
+    "preco": 549.00,
+    "descricao": "Máscara de dormir com luzes suaves e áudio direcional que sugerem temas aos sonhos durante o REM."
+  },
+  {
+    "id": 8,
+    "nome": "Semeador Onírico (cartuchos de tema, 6 unidades)",
+    "preco": 139.90,
+    "descricao": "Cartuchos aromáticos para difusor de quarto. Cada tema (floresta, cidade, deserto, aventura, mistério, mar) usa um aroma como gatilho de memória para orientar o sonho."
+  },
+  {
+    "id": 9,
+    "nome": "Placidream Sachês (20 unidades)",
+    "preco": 34.90,
+    "descricao": "Infusão relaxante em sachês que favorece sonhos calmos e reduz a chance de pesadelos."
+  },
+  {
+    "id": 10,
+    "nome": "Nox-Off 5 mg (20 comprimidos)",
+    "preco": 78.00,
+    "descricao": "Comprimido indicado para reduzir a frequência e a intensidade de pesadelos recorrentes."
+  },
+  {
+    "id": 11,
+    "nome": "Cosmonox Gotas (30 ml)",
+    "preco": 72.50,
+    "descricao": "Gotas orais que favorecem sonhos espaciais: viagens a outros planetas, gravidade zero e contemplação de galáxias."
+  },
+  {
+    "id": 12,
+    "nome": "Reencontro Sublingual (10 pastilhas)",
+    "preco": 156.00,
+    "descricao": "Pastilhas sublinguais que estimulam sonhos com pessoas queridas, como apoio ao processo de saudade."
+  },
+  {
+    "id": 13,
+    "nome": "Fantasyl Cápsulas (30 unidades)",
+    "preco": 99.90,
+    "descricao": "Cápsulas que favorecem sonhos de fantasia e aventura: dragões, reinos antigos, magia e criaturas."
+  },
+  {
+    "id": 14,
+    "nome": "Aromasono Pillow Mist (100 ml)",
+    "preco": 42.00,
+    "descricao": "Spray de travesseiro com fragrância calmante que reforça a sensação de segurança e favorece sonhos acolhedores."
+  },
+  {
+    "id": 15,
+    "nome": "Ludomnia (30 comprimidos mastigáveis)",
+    "preco": 88.00,
+    "descricao": "Comprimidos mastigáveis que induzem sonhos em formato de jogo: fases, puzzles, regras e objetivos."
+  },
+  {
+    "id": 16,
+    "nome": "Criatix 20 mg (30 cápsulas)",
+    "preco": 119.00,
+    "descricao": "Cápsulas que estimulam conexões incomuns entre ideias durante o sono, favorecendo sonhos criativos e inspiração artística."
+  },
+  {
+    "id": 17,
+    "nome": "Poliglota Noturno (30 cápsulas)",
+    "preco": 94.50,
+    "descricao": "Cápsulas que favorecem sonhos de imersão em um idioma escolhido, reforçando o vocabulário estudado durante o dia."
+  },
+  {
+    "id": 18,
+    "nome": "Oniro-Pulse Pulseira Sensorial",
+    "preco": 479.00,
+    "descricao": "Pulseira que monitora frequência cardíaca e movimentos para identificar o REM e emitir vibrações sutis que podem ser reconhecidas como sinal dentro do sonho."
+  },
+  {
+    "id": 19,
+    "nome": "DreamLog Gravador Matinal",
+    "preco": 299.00,
+    "descricao": "Gravador de voz compacto que transcreve o relato do sonho ao acordar e o organiza em um diário."
+  },
+  {
+    "id": 20,
+    "nome": "Despertar Suave Cápsulas (30 unidades)",
+    "preco": 69.90,
+    "descricao": "Cápsulas tomadas no jantar que ajudam a lembrar dos sonhos com mais detalhes ao acordar."
+  },
+  {
+    "id": 21,
+    "nome": "Estabilix Gotas (30 ml)",
+    "preco": 83.00,
+    "descricao": "Gotas que ajudam a manter a continuidade do sonho, evitando despertares prematuros durante a lucidez."
+  },
+  {
+    "id": 22,
+    "nome": "Tropicália Sleep Adesivo Transdérmico (7 unidades)",
+    "preco": 74.00,
+    "descricao": "Adesivo de liberação lenta que induz sonhos de praia, calor e paisagens tropicais ao longo da noite."
+  },
+  {
+    "id": 23,
+    "nome": "Chronos-Dream 15 mg (20 comprimidos)",
+    "preco": 134.00,
+    "descricao": "Comprimidos que alteram a percepção temporal dos sonhos, induzindo cenários de passado e futuro."
+  },
+  {
+    "id": 24,
+    "nome": "Silentium Plus Fones de Sono",
+    "preco": 389.00,
+    "descricao": "Fones de sono ultrafinos que tocam ruído rosa e batidas binaurais sincronizadas com as fases do sono."
+  },
+  {
+    "id": 25,
+    "nome": "Kit Onírico Iniciante",
+    "preco": 249.90,
+    "descricao": "Kit de entrada com Placidream, Despertar Suave, Aromasono Pillow Mist e um diário de sonhos impresso, para quem está começando."
+  }
+]
